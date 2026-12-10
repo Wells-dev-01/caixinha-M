@@ -10,7 +10,7 @@ SCOPES = ["https://www.googleapis.com/auth/spreadsheets"]
 FUSO = ZoneInfo("America/Sao_Paulo")
 
 st.set_page_config(page_title="Adicionar dados na planilha", page_icon="📝")
-
+st.write(st.secrets)
 
 @st.cache_resource
 def conectar():
